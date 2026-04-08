@@ -1,0 +1,19 @@
+# Python
+__pycache__
+
+# Distribution / packaging / environment
+.Python
+.venv
+uv.lock
+
+
+# Environments
+.env
+.env.example
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
