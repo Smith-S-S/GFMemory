@@ -17,3 +17,9 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+
+# ChromaDb
+gfmemory/storage/vector_db
+
+# Sqlite
+gfmemory/storage/sqlite_db
