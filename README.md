@@ -1,4 +1,4 @@
-# GFMemory (Memory Girlfriend)
+# GFMemory (The AI that never forgets your fights)
 
 GFMemory is a memory-aware conversational AI built using LangGraph and LangChain. It uses an architectural design involving dual-write storage. Every conversation is analyzed by an observer agent which extracts detailed observations, and these facts are then saved to a dual-store memory consisting of:
 - **SQLite**: Structured storage for session logs, human user prompts, system observations, and session summaries.
